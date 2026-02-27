@@ -548,6 +548,11 @@
   ],
 
   "GlobalConfiguration": {
-    "BaseUrl": "http://localhost:5000"
+    "BaseUrl": "http://localhost:5000",
+    "DownstreamHeaderTransform": {
+      "X-User-Id": "{X-User-Id}",
+      "X-User-Email": "{X-User-Email}",
+      "X-User-Role": "{X-User-Role}"
+    }
   }
 }

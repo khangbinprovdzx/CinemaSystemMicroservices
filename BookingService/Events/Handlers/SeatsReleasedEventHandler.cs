@@ -75,7 +75,7 @@ namespace BookingService.Events.Handlers
 
                 // Get all PENDING bookings for this user
                 var userPendingBookings = await unitOfWork.Bookings
-                    .GetUserPendingBookingsAsync(evt.UserId);
+                    .GetUserPendingBookingsAsync(evt.UserId); /// Lấy tất cả bookings Pending của user
 
                 if (!userPendingBookings.Any())
                 {

@@ -133,7 +133,7 @@ namespace UserService.Services
                     {
                         UserId = user.UserId,
                         FullName = user.FullName,
-                        Avatar = user.Avatar // TODO: Thêm field Avatar vào User model nếu cần
+                        Avatar = user.Avatar 
                     });
                 }
             }

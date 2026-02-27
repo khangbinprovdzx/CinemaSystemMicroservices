@@ -32,7 +32,7 @@ namespace BookingService.Repositories
         {
             get
             {
-                // ✅ FIXED: Truyền logger vào constructor
+                // Truyền logger vào constructor
                 _bookingRepository ??= new BookingRepository(
                     _context,
                     _loggerFactory.CreateLogger<BookingRepository>());
